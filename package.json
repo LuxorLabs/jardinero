@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@daytona/sdk": "0.231.1",
-    "@tenkicloud/sandbox": "1.4.1",
+    "@tenkicloud/sandbox": "1.5.1",
     "freestyle": "0.2.23",
     "yaml": "2.9.1"
   },

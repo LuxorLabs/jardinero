@@ -179,8 +179,8 @@ importers:
         specifier: 0.231.1
         version: 0.231.1(debug@4.4.3)
       '@tenkicloud/sandbox':
-        specifier: 1.5.1
-        version: 1.5.1
+        specifier: 1.5.3
+        version: 1.5.3
       freestyle:
         specifier: 0.2.23
         version: 0.2.23
@@ -1140,8 +1140,8 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  '@tenkicloud/sandbox@1.5.1':
-    resolution: {integrity: sha512-r96WU+hpjLt5HOJuCN6itU9D1zgAZo0+Y+qDbvebCazWJZu3kGpvXa++zQwIxlLuRsqDnlCOpHqhsOr9PCJfJA==}
+  '@tenkicloud/sandbox@1.5.3':
+    resolution: {integrity: sha512-R7V9FdM4/UwzZTfEBdmbgKao+aYMH3w6qAc4FZa+h6eQRF3bnMbxC2EBHMFhMQpurP+Jl5cgZYBFukSR2eNV6Q==}
     engines: {node: '>=18'}
 
   '@tybys/wasm-util@0.10.4':
@@ -2907,7 +2907,7 @@ snapshots:
       tailwindcss: 4.3.5
       vite: 8.3.8(@types/node@25.9.9)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
 
-  '@tenkicloud/sandbox@1.5.1':
+  '@tenkicloud/sandbox@1.5.3':
     dependencies:
       '@bufbuild/protobuf': 2.12.1
       '@connectrpc/connect': 2.1.2(@bufbuild/protobuf@2.12.1)

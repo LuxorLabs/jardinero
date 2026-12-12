@@ -3,7 +3,7 @@
 # is pinned by version and digest; keep the version in step with Dockerfile.prod
 # and .nvmrc.
 # Must match `packageManager` in package.json.
-ARG PNPM_VERSION=12.23.0
+ARG PNPM_VERSION=12.24.0
 
 FROM node:24.24.0-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
 ARG PNPM_VERSION
